@@ -1,0 +1,49 @@
+main{
+    margin: 0px;
+    padding: 0px;
+    background: black;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: grid;
+    height: 800px;
+    width: 800px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+.green{
+    background: lightgreen;
+    border: 1px solid black;
+}
+.white{
+    background: white;
+    border: 1px solid black;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.section{
+    color: white;
+    position: absolute;
+    display: inline;
+}
+.chess{
+    font-weight: bold;
+    font-size: 150px;
+    margin-top: 22rem;
+    margin-left: 5rem;
+    font-family:'Times New Roman', Times, serif;
+    position: absolute;
+}
+.pieces{
+    font-weight: bold;
+    font-size: 50px;
+    margin-top: 15rem;
+    margin-left: 100rem;
+    font-family:'Times New Roman', Times, serif;
+}
